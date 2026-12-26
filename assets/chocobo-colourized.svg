@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="112" viewBox="19 467 294 112" role="img" aria-labelledby="title description"><title id="title">Chocobo Colourized</title><desc id="description">Calculate a colour change and plan the fruit feeding order.</desc><g id="project-colour">
+          <path d="M25.5 467.5 L305.5 467.5 C308.8137 467.5 311.5 470.1863 311.5 473.5 L311.5 571.5 C311.5 574.8137 308.8137 577.5 305.5 577.5 L25.5 577.5 C22.1863 577.5 19.5 574.8137 19.5 571.5 L19.5 473.5 C19.5 470.1863 22.1863 467.5 25.5 467.5 Z" fill="#131419" stroke="#29292e" />
+          <path d="M39 480 L58 480 C61.3137 480 64 482.6863 64 486 L64 505 C64 508.3137 61.3137 511 58 511 L39 511 C35.6863 511 33 508.3137 33 505 L33 486 C33 482.6863 35.6863 480 39 480 Z" fill="#1e1d22" stroke="#343037" />
+          <path d="M48.5 489 L54.5 497 C54.5 500.3137 51.8137 503 48.5 503 C45.1863 503 42.5 500.3137 42.5 497 Z" fill="none" stroke="#af9ba8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+          <text transform="matrix(1 0 0 1 73 501)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#dbd3cf"><tspan x="0" y="0">Chocobo Colourized</tspan></text>
+          <path d="M281 498 L290 489 M283 489 L290 489 L290 496" fill="none" stroke="#8c7e77" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+          <text transform="matrix(1 0 0 1 34 536)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ada6a3"><tspan x="0" y="0">Calculate a colour change and</tspan></text>
+          <text transform="matrix(1 0 0 1 34 556)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ada6a3"><tspan x="0" y="0">plan the fruit feeding order.</tspan></text>
+        </g>
+      </svg>

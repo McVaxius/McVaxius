@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="112" viewBox="325 467 294 112" role="img" aria-labelledby="title description"><title id="title">Hello Fellow Human</title><desc id="description">Set roleplay responses for nearby players and emotes.</desc><g id="project-roleplay">
+          <path d="M331.5 467.5 L611.5 467.5 C614.8137 467.5 617.5 470.1863 617.5 473.5 L617.5 571.5 C617.5 574.8137 614.8137 577.5 611.5 577.5 L331.5 577.5 C328.1863 577.5 325.5 574.8137 325.5 571.5 L325.5 473.5 C325.5 470.1863 328.1863 467.5 331.5 467.5 Z" fill="#131419" stroke="#29292e" />
+          <path d="M345 480 L364 480 C367.3137 480 370 482.6863 370 486 L370 505 C370 508.3137 367.3137 511 364 511 L345 511 C341.6863 511 339 508.3137 339 505 L339 486 C339 482.6863 341.6863 480 345 480 Z" fill="#1e1d22" stroke="#343037" />
+          <path d="M347.5 490 L361.5 490 L361.5 499 L354.5 499 L350.5 502 L350.5 499 L347.5 499 Z M350.5 494 L358.5 494 M350.5 496 L355.5 496" fill="none" stroke="#ada296" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+          <text transform="matrix(1 0 0 1 379 501)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#dbd3cf"><tspan x="0" y="0">Hello Fellow Human</tspan></text>
+          <path d="M587 498 L596 489 M589 489 L596 489 L596 496" fill="none" stroke="#8c7e77" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+          <text transform="matrix(1 0 0 1 340 536)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ada6a3"><tspan x="0" y="0">Set roleplay responses for</tspan></text>
+          <text transform="matrix(1 0 0 1 340 556)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ada6a3"><tspan x="0" y="0">nearby players and emotes.</tspan></text>
+        </g>
+      </svg>
