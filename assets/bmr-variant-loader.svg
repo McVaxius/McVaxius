@@ -1,11 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="294" height="112" viewBox="631 467 294 112" role="img" aria-labelledby="title description"><title id="title">BMR Variant Loader</title><desc id="description">Public plugin packages and the Dalamud repository feed.</desc><g id="project-feed">
-          <path d="M637.5 467.5 L917.5 467.5 C920.8137 467.5 923.5 470.1863 923.5 473.5 L923.5 571.5 C923.5 574.8137 920.8137 577.5 917.5 577.5 L637.5 577.5 C634.1863 577.5 631.5 574.8137 631.5 571.5 L631.5 473.5 C631.5 470.1863 634.1863 467.5 637.5 467.5 Z" fill="#131419" stroke="#29292e" />
-          <path d="M651 480 L670 480 C673.3137 480 676 482.6863 676 486 L676 505 C676 508.3137 673.3137 511 670 511 L651 511 C647.6863 511 645 508.3137 645 505 L645 486 C645 482.6863 647.6863 480 651 480 Z" fill="#1e1d22" stroke="#343037" />
-          <path d="M653.5 492 L660.5 488 L667.5 492 L667.5 500 L660.5 504 L653.5 500 Z M653.5 492 L660.5 496 L667.5 492 M660.5 496 L660.5 504" fill="none" stroke="#98a39e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-          <text transform="matrix(1 0 0 1 685 501)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#dbd3cf"><tspan x="0" y="0">BMR Variant Loader</tspan></text>
-          <path d="M893 498 L902 489 M895 489 L902 489 L902 496" fill="none" stroke="#8c7e77" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
-          <text transform="matrix(1 0 0 1 646 536)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ada6a3"><tspan x="0" y="0">Public plugin packages and the</tspan></text>
-          <text transform="matrix(1 0 0 1 646 556)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ada6a3"><tspan x="0" y="0">Dalamud repository feed.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="title description" width="464" height="46" viewBox="540 575 464 46" role="img"><title id="title">BMR Variant Loader</title><desc id="description">Public plugin packages and Dalamud feed</desc><g id="entry-feed">
+          <path d="M544 575 L1000 575 C1002.2092 575 1004 576.7908 1004 579 L1004 616 C1004 618.2092 1002.2092 620 1000 620 L544 620 C541.7908 620 540 618.2092 540 616 L540 579 C540 576.7908 541.7908 575 544 575 Z" fill="#11171b" />
+          <path d="M547 581 L572 581 C574.7614 581 577 583.2386 577 586 L577 610 C577 612.7614 574.7614 615 572 615 L547 615 C544.2386 615 542 612.7614 542 610 L542 586 C542 583.2386 544.2386 581 547 581 Z" fill="#1d2627" stroke="#34443d" />
+          <path d="M559.5 590 L567.5 594 L567.5 602 L559.5 606 L551.5 602 L551.5 594 Z M551.5 594 L559.5 598 L567.5 594 M559.5 598 L559.5 606" fill="none" stroke="#9cad9e" stroke-width="1.24" stroke-linecap="round" stroke-linejoin="round" />
+          <text transform="matrix(1 0 0 1 590 593)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#d2dad2"><tspan x="0" y="0">BMR Variant Loader</tspan></text>
+          <text transform="matrix(1 0 0 1 590 613)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="13" fill="#a2afa7"><tspan x="0" y="0">Public plugin packages and Dalamud feed</tspan></text>
+          <path d="M986 596 L994 588 M988 588 L994 588 L994 594" fill="none" stroke="#809185" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
         </g>
       </svg>

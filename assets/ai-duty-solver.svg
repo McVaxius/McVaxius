@@ -1,11 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="294" height="112" viewBox="325 342 294 112" role="img" aria-labelledby="title description"><title id="title">AI Duty Solver</title><desc id="description">Duty objectives and encounter routing.</desc><g id="project-duty">
-          <path d="M331.5 342.5 L611.5 342.5 C614.8137 342.5 617.5 345.1863 617.5 348.5 L617.5 446.5 C617.5 449.8137 614.8137 452.5 611.5 452.5 L331.5 452.5 C328.1863 452.5 325.5 449.8137 325.5 446.5 L325.5 348.5 C325.5 345.1863 328.1863 342.5 331.5 342.5 Z" fill="#131419" stroke="#29292e" />
-          <path d="M345 355 L364 355 C367.3137 355 370 357.6863 370 361 L370 380 C370 383.3137 367.3137 386 364 386 L345 386 C341.6863 386 339 383.3137 339 380 L339 361 C339 357.6863 341.6863 355 345 355 Z" fill="#1e1d22" stroke="#343037" />
-          <path d="M348.5 367 L354.5 363 L360.5 367 L360.5 374 L354.5 378 L348.5 374 Z M354.5 364 L354.5 377 M350.5 369 L354.5 372 L358.5 369" fill="none" stroke="#97a6b4" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-          <text transform="matrix(1 0 0 1 379 376)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#dbd3cf"><tspan x="0" y="0">AI Duty Solver</tspan></text>
-          <path d="M587 373 L596 364 M589 364 L596 364 L596 371" fill="none" stroke="#8c7e77" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
-          <text transform="matrix(1 0 0 1 340 411)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ada6a3"><tspan x="0" y="0">Duty objectives and encounter</tspan></text>
-          <text transform="matrix(1 0 0 1 340 431)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ada6a3"><tspan x="0" y="0">routing.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="title description" width="464" height="46" viewBox="35 513 464 46" role="img"><title id="title">AI Duty Solver</title><desc id="description">Duty objectives and encounter routing</desc><g id="entry-duty">
+          <path d="M39 513 L495 513 C497.2091 513 499 514.7908 499 517 L499 554 C499 556.2092 497.2091 558 495 558 L39 558 C36.7909 558 35 556.2092 35 554 L35 517 C35 514.7908 36.7909 513 39 513 Z" fill="#11171b" />
+          <path d="M42 519 L67 519 C69.7614 519 72 521.2386 72 524 L72 548 C72 550.7614 69.7614 553 67 553 L42 553 C39.2386 553 37 550.7614 37 548 L37 524 C37 521.2386 39.2386 519 42 519 Z" fill="#1d2627" stroke="#34443d" />
+          <path d="M54.5 528 L61.5 532 L61.5 541 L54.5 544 L47.5 541 L47.5 532 Z M54.5 529 L54.5 543 M48.5 533 L54.5 537 L60.5 533" fill="none" stroke="#9eb3b6" stroke-width="1.24" stroke-linecap="round" stroke-linejoin="round" />
+          <text transform="matrix(1 0 0 1 85 531)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#d2dad2"><tspan x="0" y="0">AI Duty Solver</tspan></text>
+          <text transform="matrix(1 0 0 1 85 551)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="13" fill="#a2afa7"><tspan x="0" y="0">Duty objectives and encounter routing</tspan></text>
+          <path d="M481 534 L489 526 M483 526 L489 526 L489 532" fill="none" stroke="#809185" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
         </g>
       </svg>

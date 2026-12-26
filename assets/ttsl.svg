@@ -1,11 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="294" height="112" viewBox="631 342 294 112" role="img" aria-labelledby="title description"><title id="title">TTSL</title><desc id="description">Combat HUD and party radar for reduced-rendering setups.</desc><g id="project-hud">
-          <path d="M637.5 342.5 L917.5 342.5 C920.8137 342.5 923.5 345.1863 923.5 348.5 L923.5 446.5 C923.5 449.8137 920.8137 452.5 917.5 452.5 L637.5 452.5 C634.1863 452.5 631.5 449.8137 631.5 446.5 L631.5 348.5 C631.5 345.1863 634.1863 342.5 637.5 342.5 Z" fill="#131419" stroke="#29292e" />
-          <path d="M651 355 L670 355 C673.3137 355 676 357.6863 676 361 L676 380 C676 383.3137 673.3137 386 670 386 L651 386 C647.6863 386 645 383.3137 645 380 L645 361 C645 357.6863 647.6863 355 651 355 Z" fill="#1e1d22" stroke="#343037" />
-          <path d="M653.5 372 L656.5 372 L658.5 367 L661.5 376 L663.5 372 L667.5 372 M653.5 365 L667.5 365 L667.5 378 L653.5 378 Z" fill="none" stroke="#94a99f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-          <text transform="matrix(1 0 0 1 685 376)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#dbd3cf"><tspan x="0" y="0">TTSL</tspan></text>
-          <path d="M893 373 L902 364 M895 364 L902 364 L902 371" fill="none" stroke="#8c7e77" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
-          <text transform="matrix(1 0 0 1 646 411)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ada6a3"><tspan x="0" y="0">Combat HUD and party radar</tspan></text>
-          <text transform="matrix(1 0 0 1 646 431)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ada6a3"><tspan x="0" y="0">for reduced-rendering setups.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="title description" width="464" height="46" viewBox="35 575 464 46" role="img"><title id="title">TTSL</title><desc id="description">Combat HUD and party radar</desc><g id="entry-hud">
+          <path d="M39 575 L495 575 C497.2091 575 499 576.7908 499 579 L499 616 C499 618.2092 497.2091 620 495 620 L39 620 C36.7909 620 35 618.2092 35 616 L35 579 C35 576.7908 36.7909 575 39 575 Z" fill="#11171b" />
+          <path d="M42 581 L67 581 C69.7614 581 72 583.2386 72 586 L72 610 C72 612.7614 69.7614 615 67 615 L42 615 C39.2386 615 37 612.7614 37 610 L37 586 C37 583.2386 39.2386 581 42 581 Z" fill="#1d2627" stroke="#34443d" />
+          <path d="M46.5 591 L62.5 591 L62.5 605 L46.5 605 Z M48.5 598 L51.5 598 L53.5 594 L55.5 602 L58.5 597 L60.5 597" fill="none" stroke="#98ad9e" stroke-width="1.24" stroke-linecap="round" stroke-linejoin="round" />
+          <text transform="matrix(1 0 0 1 85 593)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#d2dad2"><tspan x="0" y="0">TTSL</tspan></text>
+          <text transform="matrix(1 0 0 1 85 613)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="13" fill="#a2afa7"><tspan x="0" y="0">Combat HUD and party radar</tspan></text>
+          <path d="M481 596 L489 588 M483 588 L489 588 L489 594" fill="none" stroke="#809185" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
         </g>
       </svg>

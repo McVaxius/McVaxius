@@ -1,11 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="294" height="112" viewBox="19 342 294 112" role="img" aria-labelledby="title description"><title id="title">Loot Goblin</title><desc id="description">Treasure map queues, navigation, and party status.</desc><g id="project-loot">
-          <path d="M25.5 342.5 L305.5 342.5 C308.8137 342.5 311.5 345.1863 311.5 348.5 L311.5 446.5 C311.5 449.8137 308.8137 452.5 305.5 452.5 L25.5 452.5 C22.1863 452.5 19.5 449.8137 19.5 446.5 L19.5 348.5 C19.5 345.1863 22.1863 342.5 25.5 342.5 Z" fill="#131419" stroke="#29292e" />
-          <path d="M39 355 L58 355 C61.3137 355 64 357.6863 64 361 L64 380 C64 383.3137 61.3137 386 58 386 L39 386 C35.6863 386 33 383.3137 33 380 L33 361 C33 357.6863 35.6863 355 39 355 Z" fill="#1e1d22" stroke="#343037" />
-          <path d="M41.5 367 L55.5 367 L55.5 376 L41.5 376 Z M41.5 370 L55.5 370 M47.5 370 L47.5 373 L49.5 373 L49.5 370 M41.5 367 L43.5 364 L53.5 364 L55.5 367" fill="none" stroke="#ae8b79" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-          <text transform="matrix(1 0 0 1 73 376)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#dbd3cf"><tspan x="0" y="0">Loot Goblin</tspan></text>
-          <path d="M281 373 L290 364 M283 364 L290 364 L290 371" fill="none" stroke="#8c7e77" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
-          <text transform="matrix(1 0 0 1 34 411)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ada6a3"><tspan x="0" y="0">Treasure map queues, navigation,</tspan></text>
-          <text transform="matrix(1 0 0 1 34 431)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ada6a3"><tspan x="0" y="0">and party status.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="title description" width="464" height="46" viewBox="35 451 464 46" role="img"><title id="title">Loot Goblin</title><desc id="description">Treasure map queues and party navigation</desc><g id="entry-loot">
+          <path d="M39 451 L495 451 C497.2091 451 499 452.7909 499 455 L499 492 C499 494.2091 497.2091 496 495 496 L39 496 C36.7909 496 35 494.2091 35 492 L35 455 C35 452.7909 36.7909 451 39 451 Z" fill="#11171b" />
+          <path d="M42 457 L67 457 C69.7614 457 72 459.2386 72 462 L72 486 C72 488.7614 69.7614 491 67 491 L42 491 C39.2386 491 37 488.7614 37 486 L37 462 C37 459.2386 39.2386 457 42 457 Z" fill="#1d2627" stroke="#34443d" />
+          <path d="M46.5 470 L62.5 470 L62.5 480 L46.5 480 Z M46.5 470 L49.5 467 L59.5 467 L62.5 470 M46.5 474 L62.5 474 M52.5 474 L52.5 477 L56.5 477 L56.5 474" fill="none" stroke="#b0a085" stroke-width="1.24" stroke-linecap="round" stroke-linejoin="round" />
+          <text transform="matrix(1 0 0 1 85 469)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#d2dad2"><tspan x="0" y="0">Loot Goblin</tspan></text>
+          <text transform="matrix(1 0 0 1 85 489)" x="0" y="0" xml:space="preserve" font-family="'Segoe UI', sans-serif" font-size="13" fill="#a2afa7"><tspan x="0" y="0">Treasure map queues and party navigation</tspan></text>
+          <path d="M481 472 L489 464 M483 464 L489 464 L489 470" fill="none" stroke="#809185" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
         </g>
       </svg>
