@@ -33,12 +33,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/McVaxius/EGohd"><img src="assets/directory-v1/cards/egohd.svg" width="390" alt="EGohd. PvP player nameplate visibility."></a>
   <a href="https://github.com/McVaxius/FrenRider"><img src="assets/directory-v1/cards/frenrider.svg" width="390" alt="Fren Rider. Party following and mount coordination."></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/McVaxius/LanParty"><img src="assets/directory-v1/cards/lanparty.svg" width="390" alt="LAN Party. Cross-client roulette coordination."></a>
   <a href="https://github.com/McVaxius/LootGoblin"><img src="assets/directory-v1/cards/lootgoblin.svg" width="390" alt="Loot Goblin. Treasure map queues and party navigation."></a>
 </p>
 
@@ -86,10 +81,6 @@
 
 <p align="center">
   <a href="https://github.com/McVaxius/HelloFellowHuman"><img src="assets/directory-v1/cards/hellofellowhuman.svg" width="390" alt="Hello Fellow Human. Roleplay responses to players and emotes."></a>
-  <a href="https://github.com/McVaxius/jdhog"><img src="assets/directory-v1/cards/jdhog.svg" width="390" alt="JabberDhog. Offline-first roleplay chatbot project."></a>
-</p>
-
-<p align="center">
   <a href="https://github.com/McVaxius/Krangler"><img src="assets/directory-v1/cards/krangler.svg" width="390" alt="Krangler. Screenshot privacy and local appearance."></a>
 </p>
 
@@ -159,16 +150,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/McVaxius/Dalamud.DiscordBridge"><img src="assets/directory-v1/cards/dalamud.discordbridge.svg" width="390" alt="Dalamud Discord Bridge. Bridge for Dalamud and Discord."></a>
-  <a href="https://github.com/McVaxius/EurekaSuite-releases"><img src="assets/directory-v1/cards/eurekasuite-releases.svg" width="390" alt="Eureka Suite Releases. Public releases of the Eureka Suite plugin."></a>
-</p>
-
-<p align="center">
   <a href="https://github.com/McVaxius/Presets"><img src="assets/directory-v1/cards/presets.svg" width="390" alt="Presets. Splatoon preset collection."></a>
-  <a href="https://github.com/McVaxius/PuppetMaster_Fork"><img src="assets/directory-v1/cards/puppetmaster_fork.svg" width="390" alt="PuppetMaster Fork. PuppetMaster with whitelist and blacklist."></a>
+  <a href="https://github.com/McVaxius/SomethingNeedDoing"><img src="assets/directory-v1/cards/somethingneeddoing.svg" width="390" alt="Something Need Doing Legacy. Legacy version of the Dalamud scripting plugin."></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/McVaxius/SomethingNeedDoing"><img src="assets/directory-v1/cards/somethingneeddoing.svg" width="390" alt="Something Need Doing Legacy. Legacy version of the Dalamud scripting plugin."></a>
-  <a href="https://github.com/McVaxius/SomethingNeedDoing-1"><img src="assets/directory-v1/cards/somethingneeddoing-1.svg" width="390" alt="Something Need Doing. Lua scripting and macro expansion."></a>
-</p>
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/directory-v1/ocarina-of-tesseract-mobile.svg">
+  <img src="assets/directory-v1/ocarina-of-tesseract.svg" width="100%" alt="Ocarina of Tesseract. A total conversion of Nintendo 64 Ocarina of Time v1.2 into an action RPG. Play as Link or Linkle with up to two active allies and unlock Navi as a fourth fighter. Build each fighter's stats through level 100, set their tactics, and discover 400 affixes across gear and named enemies. Seeded New Game+ uses Ship of Harkinian's randomizer to shuffle dungeon finds and other progression items.">
+</picture>
