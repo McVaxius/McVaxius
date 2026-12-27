@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="401" height="69" viewBox="14 127 401 69" role="img" aria-labelledby="title description">
+  <title id="title">BMR Variant Loader</title>
+  <desc id="description">Public plugin packages and the Dalamud feed.</desc>
+  <defs>
+    <linearGradient id="project-card" x2="1" y2="1">
+      <stop stop-color="#222e32" />
+      <stop offset="1" stop-color="#1b2529" />
+    </linearGradient>
+    <symbol id="arrow-external" viewBox="0 0 16 16">
+      <path d="M4 12l8-8m-6 0h6v6" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="icon-box" viewBox="0 0 24 24">
+      <path d="m3 8 9-4 9 4v9l-9 4-9-4Zm0 0 9 4 9-4m-9 4v9m-4-15 9 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+  </defs>
+  <style>    text {font-family:"Segoe UI",Arial,sans-serif;fill:#eae9e2}
+    .repo-name {font-size:16px;font-weight:650}
+    .repo-desc {font-size:13px;fill:#b8c3bf}</style>
+  <rect x="15" y="128" width="399" height="67" rx="9" fill="url(#project-card)" class="link-frame" stroke="#3b494a" />
+  <rect x="25" y="142" width="36" height="36" rx="8" fill="#382f24" />
+  <use href="#icon-box" x="32" y="149" width="22" height="22" color="#dfc59c" />
+  <text x="70" y="155" class="repo-name">BMR Variant Loader</text>
+  <text x="70" y="175" class="repo-desc">Public plugin packages and the Dalamud feed.</text>
+  <use href="#arrow-external" x="384" y="143" width="14" height="14" color="#dfc59c" />
+</svg>

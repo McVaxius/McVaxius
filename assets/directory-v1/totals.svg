@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90" role="img" aria-labelledby="title description">
+  <title id="title">Repository totals</title>
+  <desc id="description">GitHub package downloads, release assets, and public repos.</desc>
+  <defs>
+    <linearGradient id="project-card" x2="1" y2="1">
+      <stop stop-color="#222e32" />
+      <stop offset="1" stop-color="#1b2529" />
+    </linearGradient>
+  </defs>
+  <style>    text {font-family:"Segoe UI",Arial,sans-serif;fill:#eae9e2}
+    .note {font-size:13px;fill:#b5bfbd}
+    .total {font-size:32px;font-weight:680;font-variant-numeric:tabular-nums;letter-spacing:-.8px}
+    .highlight {fill:#f0c69e}</style>
+  <rect x="9" y="4" width="288" height="82" rx="11" fill="#2b2723" stroke="#6a5040" />
+  <text x="21" y="42" class="total highlight" id="total-packages">100,135</text>
+  <text x="21" y="65" class="note">Package downloads</text>
+  <rect x="306" y="4" width="288" height="82" rx="11" fill="url(#project-card)" stroke="#42504f" />
+  <text x="318" y="42" class="total" id="total-assets">110,707</text>
+  <text x="318" y="65" class="note">Release asset downloads</text>
+  <rect x="603" y="4" width="288" height="82" rx="11" fill="url(#project-card)" stroke="#42504f" />
+  <text x="615" y="42" class="total" id="total-repositories">44</text>
+  <text x="615" y="65" class="note">Public repositories</text>
+</svg>

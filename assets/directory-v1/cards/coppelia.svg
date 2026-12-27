@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="401" height="69" viewBox="14 205 401 69" role="img" aria-labelledby="title description">
+  <title id="title">Coppelia</title>
+  <desc id="description">Watched-target healing and party support.</desc>
+  <defs>
+    <linearGradient id="project-card" x2="1" y2="1">
+      <stop stop-color="#222e32" />
+      <stop offset="1" stop-color="#1b2529" />
+    </linearGradient>
+    <symbol id="arrow-external" viewBox="0 0 16 16">
+      <path d="M4 12l8-8m-6 0h6v6" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24">
+      <path d="M12 19C8 16 4 12 4 8a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-4 8-8 11Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+  </defs>
+  <style>    text {font-family:"Segoe UI",Arial,sans-serif;fill:#eae9e2}
+    .repo-name {font-size:16px;font-weight:650}
+    .repo-desc {font-size:13px;fill:#b8c3bf}</style>
+  <rect x="15" y="206" width="399" height="67" rx="9" fill="url(#project-card)" class="link-frame" stroke="#3b494a" />
+  <rect x="25" y="220" width="36" height="36" rx="8" fill="#3a2b25" />
+  <use href="#icon-heart" x="32" y="227" width="22" height="22" color="#e3b795" />
+  <text x="70" y="233" class="repo-name">Coppelia</text>
+  <text x="70" y="253" class="repo-desc">Watched-target healing and party support.</text>
+  <use href="#arrow-external" x="384" y="221" width="14" height="14" color="#e3b795" />
+</svg>

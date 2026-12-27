@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="401" height="69" viewBox="14 127 401 69" role="img" aria-labelledby="title description">
+  <title id="title">DhogGPT</title>
+  <desc id="description">In-game chat translation.</desc>
+  <defs>
+    <linearGradient id="project-card" x2="1" y2="1">
+      <stop stop-color="#222e32" />
+      <stop offset="1" stop-color="#1b2529" />
+    </linearGradient>
+    <symbol id="arrow-external" viewBox="0 0 16 16">
+      <path d="M4 12l8-8m-6 0h6v6" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="icon-bubble" viewBox="0 0 24 24">
+      <path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-5 3V7a2 2 0 0 1 1-2Zm3 5h9m-9 3h6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+  </defs>
+  <style>    text {font-family:"Segoe UI",Arial,sans-serif;fill:#eae9e2}
+    .repo-name {font-size:16px;font-weight:650}
+    .repo-desc {font-size:13px;fill:#b8c3bf}</style>
+  <rect x="15" y="128" width="399" height="67" rx="9" fill="url(#project-card)" class="link-frame" stroke="#3b494a" />
+  <rect x="25" y="142" width="36" height="36" rx="8" fill="#352a3e" />
+  <use href="#icon-bubble" x="32" y="149" width="22" height="22" color="#d0b5dd" />
+  <text x="70" y="155" class="repo-name">DhogGPT</text>
+  <text x="70" y="175" class="repo-desc">In-game chat translation.</text>
+  <use href="#arrow-external" x="384" y="143" width="14" height="14" color="#d0b5dd" />
+</svg>

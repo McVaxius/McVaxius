@@ -17,17 +17,18 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7.0.1
-      - name: Refresh the README
+      - name: Refresh downloads and contribution activity
         run: node scripts/update-downloads.mjs
         env:
           GH_TOKEN: ${{ github.token }}
       - name: Publish the updated counts
         run: |
-          if git diff --quiet -- README.md assets/repository-downloads.svg; then
+          files=(README.md assets/directory-v1/contributions.svg assets/directory-v1/totals.svg assets/directory-v1/totals-mobile.svg)
+          if git diff --quiet -- "${files[@]}"; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- README.md assets/repository-downloads.svg
-          git commit -m 'Refresh profile download counts'
+          git add -- "${files[@]}"
+          git commit -m 'Refresh profile downloads and activity'
           git push
