@@ -123,13 +123,16 @@
   </mask>
 </defs>
   <style>
+    .alley-rain { display: none; }
     @media (prefers-reduced-motion: no-preference) {
       .alley-flare-left { animation: alley-lift-left 4.5s -.8s ease-in-out infinite alternate; }
       .alley-flare-right { animation: alley-lift-right 5.7s -2s ease-in-out infinite alternate; }
-      .alley-flame-cast { animation: alley-cast 3.4s -1.2s ease-in-out infinite alternate; }
-      .alley-smoke-reel { animation: alley-wisp 11s -1.9s ease-in-out infinite alternate; }
+      .alley-flame-cast { animation: alley-cast 5.9s -1.6s ease-in-out infinite; }
+      .alley-smoke-reel { animation: alley-wisp 14s -2s ease-in-out infinite; }
       .alley-rising-ember { animation: alley-ember var(--duration,5s) var(--delay,0s) ease-out infinite; }
-      .alley-puddle-light { animation: alley-puddle 5.7s -2s ease-in-out infinite alternate; }
+      .alley-puddle-light { animation: alley-cast 5.9s -1.32s ease-in-out infinite; }
+      .alley-blossom-halo { animation: alley-cast 5.9s -1.72s ease-in-out infinite; }
+      .alley-rain { display: inline; animation: alley-rainfall var(--duration) var(--delay) linear infinite; }
       @keyframes alley-lift-left {
         0% { transform: translate(-1px,4px); opacity:.23; }
         53% { transform: translate(1px,-3px); opacity:.59; }
@@ -140,10 +143,31 @@
         57% { transform: translate(-2px,-3px); opacity:.49; }
         100% { transform: translate(0,-9px); opacity:.36; }
       }
-      @keyframes alley-cast { from { opacity:.35; } to { opacity:.63; } }
-      @keyframes alley-wisp { from { transform:translate(-3px,8px);opacity:.17; } to {transform:translate(8px,-10px);opacity:.43;} }
-      @keyframes alley-ember { 0% { transform:translate(0,8px); opacity:0; } 26% {opacity:.78;} 73% {opacity:.28;} 100% {transform:translate(-9px,-47px); opacity:0;} }
-      @keyframes alley-puddle { from { opacity:.42; } to { opacity:.79; } }
+      @keyframes alley-cast {
+        0%, 100% { opacity: .38; }
+        21% { opacity: .78; }
+        37% { opacity: .49; }
+        58% { opacity: .64; }
+        76% { opacity: .43; }
+      }
+      @keyframes alley-wisp {
+        0%, 100% { transform: translate(-8px, 19px); opacity: 0; }
+        24% { opacity: .46; }
+        62% { opacity: .33; }
+        96% { transform: translate(19px, -28px); opacity: 0; }
+      }
+      @keyframes alley-ember {
+        0% { transform: translate(0, 8px); opacity: 0; }
+        23% { opacity: .94; }
+        56% { transform: translate(9px, -32px); opacity: .52; }
+        100% { transform: translate(-10px, -76px); opacity: 0; }
+      }
+      @keyframes alley-rainfall {
+        0% { transform: translate(0, -28px); opacity: 0; }
+        30% { opacity: .28; }
+        76% { opacity: .18; }
+        100% { transform: translate(-23px, 58px); opacity: 0; }
+      }
     }
   </style>
   <g clip-path="url(#alley-corner)">
@@ -275,7 +299,7 @@
     </g>
     <g id="alley-blossom-layer" inkscape:groupmode="layer" inkscape:label="OpenAI insignia">
       <ellipse cx="775" cy="187" rx="40" ry="39" fill="url(#alley-emblem-shadow)" />
-      <ellipse cx="775" cy="187" rx="30" ry="29" fill="url(#alley-fire-falloff)" opacity=".48" />
+      <ellipse class="alley-blossom-halo" cx="775" cy="187" rx="30" ry="29" fill="url(#alley-fire-falloff)" opacity=".48" />
       <use xlink:href="#alley-blossom" transform="translate(775 187) scale(.134) translate(-357.837 -357.837)" fill="#f5fff0" />
     </g>
     <g id="alley-water-layer" inkscape:groupmode="layer" inkscape:label="Rainwater and cast reflections" aria-hidden="true">
@@ -384,6 +408,14 @@
       <g transform="translate(562 0) scale(.451)" clip-path="url(#alley-near-center-shape)">
         <use xlink:href="#alley-original-art" />
       </g>
+    </g>
+    <g id="alley-rain-layer" inkscape:groupmode="layer" inkscape:label="Foreground rain" aria-hidden="true" fill="none" stroke="#a4bbc4" stroke-linecap="round">
+      <path class="alley-rain" d="M510 41l-4 15m109 56l-5 18m421-65l-4 14m119 127l-4 16m-181 286l-5 20"
+            stroke-width=".9" style="--duration:1.8s;--delay:-.38s" />
+      <path class="alley-rain" d="M536 212l-5 18m177-195l-4 15m268 42l-4 15m129 53l-4 15m63 351l-3 12"
+            stroke-width=".75" style="--duration:2.35s;--delay:-1.42s" />
+      <path class="alley-rain" d="M441 77l-4 15m183 258l-3 12m559-264l-5 19m-120 197l-4 15m-49 186l-4 15"
+            stroke-width="1.05" style="--duration:2.12s;--delay:-.94s" />
     </g>
     <g id="alley-title-layer" inkscape:groupmode="layer" inkscape:label="Black scrim and editable title">
       <rect width="1200" height="610" fill="url(#alley-frame-vignette)" />

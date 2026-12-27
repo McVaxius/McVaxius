@@ -1,0 +1,33 @@
+name: Refresh profile downloads
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 10 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-downloads
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - name: Refresh the README
+        run: node scripts/update-downloads.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish the updated counts
+        run: |
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md
+          git commit -m 'Refresh profile download counts'
+          git push
