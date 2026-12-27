@@ -13,7 +13,7 @@
 
 ## Browse by category
 
-[Duty and party play](#duty-and-party-play) · [Daily activities and HUD](#daily-activities-and-hud) · [Chat, audio, and appearance](#chat-audio-and-appearance) · [Feeds and developer tools](#plugin-feeds-and-developer-tools) · [Public hosts and side projects](#public-hosts-and-side-projects) · [Forks](#forks)
+[Duty and party play](#user-content-duty-and-party-play) · [Daily activities and HUD](#user-content-daily-activities-and-hud) · [Chat, audio, and appearance](#user-content-chat-audio-and-appearance) · [Feeds and developer tools](#user-content-plugin-feeds-and-developer-tools) · [Public hosts and side projects](#user-content-public-hosts-and-side-projects) · [Forks](#user-content-forks)
 
 ### Duty and party play
 
