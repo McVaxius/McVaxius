@@ -7,9 +7,14 @@ const api = 'https://api.github.com';
 const token = process.env.GH_TOKEN ?? execFileSync('gh', ['auth', 'token'], { encoding: 'utf8' }).trim();
 const formatCount = new Intl.NumberFormat('en-US');
 const readmePath = new URL('../README.md', import.meta.url);
+const chartPath = new URL('../assets/repository-downloads.svg', import.meta.url);
 const packageExtension = /\.(?:zip|7z|rar|tar\.(?:gz|bz2|xz)|tgz|exe|msi|msix|appimage|dmg|pkg|deb|rpm|apk)$/i;
 const primaryPackage = 'latest.zip';
 const sourceArchive = /(?:^|[._-])(?:source|sources|src)(?:[._-]|$)/i;
+
+function escapeMarkup(text) {
+  return text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+}
 
 async function getPages(path) {
   const items = [];
@@ -101,14 +106,59 @@ const updatedReadme = readme.replace(leaderboardBlock, () =>
   // The public BMR feed publishes multiple products with the same package filename.
   const release = name === 'BMRVariantLoader-Public' ? undefined : repo?.latestPackageRelease;
   const count = repo ? `${formatCount.format(repo.packages)} package downloads · ` : '';
-  const tag = release?.tag_name.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  const tag = release ? escapeMarkup(release.tag_name) : '';
   const line = release
     ? `${count}<a href="${url}/releases/tag/${encodeURIComponent(release.tag_name)}">${tag}${release.prerelease ? ' (prerelease)' : ''}</a>`
     : `${count}<a href="${url}/releases">Releases</a>`;
   return `<!-- release-stats:${name} -->${line}<!-- /release-stats -->`;
 });
 
+const chart = await readFile(chartPath, 'utf8');
+const chartRowsBlock = /<!-- chart-rows:start -->[\s\S]*?<!-- chart-rows:end -->/g;
+const chartCounts = /(<text\b[^>]*\bid="chart-(packages|assets|repositories)"[^>]*>)\d[\d,]*(<\/text>)/g;
+const chartCountMatches = [...chart.matchAll(chartCounts)];
+if (
+  [...chart.matchAll(chartRowsBlock)].length !== 1 ||
+  chartCountMatches.length !== 3 ||
+  new Set(chartCountMatches.map(match => match[2])).size !== 3
+) {
+  throw new Error('The downloads chart needs one ranking block and three distinct counts');
+}
+
+const displayNames = new Map([
+  ['ADS', 'AI Duty Solver'],
+  ['LootGoblin', 'Loot Goblin'],
+  ['FrenRider', 'Fren Rider'],
+  ['BMRVariantLoader-Public', 'BMR Variant Loader'],
+  ['HelloFellowHuman', 'Hello Fellow Human'],
+  ['ChocoboColourized', 'Chocobo Colourized'],
+]);
+const metrics = {
+  packages: totalPackages,
+  assets: totalAssets,
+  repositories: stats.size,
+};
+const chartRows = ranking.slice(0, 5).map((repo, index) => {
+  const y = 342 + index * 44;
+  const barWidth = (382 * repo.packages / ranking[0].packages).toFixed(1);
+  const delay = (0.12 + index * 0.09).toFixed(2);
+  const label = displayNames.get(repo.name) ?? repo.name;
+  const separator = index ? '<path d="M55 ' + (y - 24) + 'H844" stroke="#303d40" />\n  ' : '';
+  return separator + `<g>
+    <text x="55" y="${y + 5}" class="row" clip-path="url(#chart-label-space)">${escapeMarkup(label)}</text>
+    <rect x="292" y="${y - 5}" width="382" height="8" rx="4" fill="#2a383c" />
+    <rect x="292" y="${y - 5}" width="${barWidth}" height="8" rx="4" class="repo-bar" style="--bar-delay:${delay}s" fill="url(#bar)" opacity="${index === 0 ? 1 : 0.81}" />
+    <text x="842" y="${y + 5}" text-anchor="end" class="count">${formatCount.format(repo.packages)}</text>
+  </g>`;
+}).join('\n  ');
+const updatedChart = chart
+  .replace(chartCounts, (_, opening, metric, closing) => opening + formatCount.format(metrics[metric]) + closing)
+  .replace(chartRowsBlock, () => `<!-- chart-rows:start -->\n  ${chartRows}\n  <!-- chart-rows:end -->`);
+
 if (updatedReadme !== readme) {
   await writeFile(readmePath, updatedReadme);
+}
+if (updatedChart !== chart) {
+  await writeFile(chartPath, updatedChart);
 }
 console.log(`Read ${stats.size} public repos and ${formatCount.format(totalAssets)} release asset downloads.`);

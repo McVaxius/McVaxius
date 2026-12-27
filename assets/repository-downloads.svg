@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="486" viewBox="0 105 900 486" role="img" aria-labelledby="title desc">
+  <title id="title">Most downloaded repositories</title>
+  <desc id="desc">Package downloads, all release asset downloads, public repository count, and a ranking of the top five package downloads. Follow the image link for the full leaderboard.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#1b2629" />
+      <stop offset=".38" stop-color="#141c1f" />
+      <stop offset="1" stop-color="#111719" />
+    </linearGradient>
+    <linearGradient id="card" x2="1" y2="1">
+      <stop stop-color="#222e31" />
+      <stop offset="1" stop-color="#1a2427" />
+    </linearGradient>
+    <linearGradient id="bar">
+      <stop stop-color="#a77656" />
+      <stop offset="1" stop-color="#dcb08b" />
+    </linearGradient>
+    <symbol id="arrow" viewBox="0 0 16 16">
+      <path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <clipPath id="chart-label-space">
+      <rect x="55" y="320" width="226" height="223" />
+    </clipPath>
+  </defs>
+  <style>
+  text { font-family: 'Segoe UI', Arial, sans-serif; fill: #eeeae2; }
+  .heading { font-size: 24px; font-weight: 650; letter-spacing: -.4px; }
+  .metric { font-size: 35px; font-weight: 680; font-variant-numeric: tabular-nums; letter-spacing: -1.1px; }
+  .large-metric { font-family: Georgia, serif; font-size: 42px; font-weight: 700; letter-spacing: -1.5px; fill: #f0c69e; }
+  .caption { font-size: 15px; fill: #b6c2bf; }
+  .small { font-size: 13px; fill: #b6c2bf; }
+  .row { font-size: 16px; font-weight: 600; }
+  .count { font-size: 16px; font-variant-numeric: tabular-nums; font-weight: 650; fill: #e7c7ab; }
+  .action { font-size: 15px; font-weight: 650; }
+  .link-ink { fill: #edbf95; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .repo-bar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: fill-download-bar .78s cubic-bezier(.19, .76, .32, 1) var(--bar-delay) both;
+    }
+  }
+  @keyframes fill-download-bar {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+</style>
+  <rect x="1" y="106" width="898" height="484" rx="20" fill="url(#backdrop)" stroke="#44504e" />
+  <rect x="34" y="124" width="290" height="106" rx="12" fill="#252420" stroke="#705444" />
+  <text x="53" y="178" class="large-metric" id="chart-packages">100,120</text>
+  <text x="54" y="205" class="caption">Package downloads</text>
+  <rect x="339" y="124" width="266" height="106" rx="12" fill="url(#card)" stroke="#3a4848" />
+  <text x="358" y="178" class="metric" id="chart-assets">110,692</text>
+  <text x="359" y="205" class="caption">Release asset downloads</text>
+  <rect x="620" y="124" width="246" height="106" rx="12" fill="url(#card)" stroke="#3a4848" />
+  <text x="639" y="178" class="metric" id="chart-repositories">44</text>
+  <text x="640" y="205" class="caption">Public repos</text>
+  <rect x="34" y="248" width="832" height="312" rx="14" fill="#182124" stroke="#3a4848" />
+  <text x="55" y="286" class="heading">Most downloaded</text>
+  <text x="821" y="283" text-anchor="end" class="action link-ink">Full top 10</text>
+  <use href="#arrow" x="829" y="270" width="15" height="15" color="#e7b58a" />
+  <text x="55" y="309" class="small">GitHub package downloads</text>
+  <!-- chart-rows:start -->
+  <g>
+    <text x="55" y="347" class="row" clip-path="url(#chart-label-space)">AI Duty Solver</text>
+    <rect x="292" y="337" width="382" height="8" rx="4" fill="#2a383c" />
+    <rect x="292" y="337" width="382.0" height="8" rx="4" class="repo-bar" style="--bar-delay:0.12s" fill="url(#bar)" opacity="1" />
+    <text x="842" y="347" text-anchor="end" class="count">14,415</text>
+  </g>
+  <path d="M55 362H844" stroke="#303d40" />
+  <g>
+    <text x="55" y="391" class="row" clip-path="url(#chart-label-space)">Loot Goblin</text>
+    <rect x="292" y="381" width="382" height="8" rx="4" fill="#2a383c" />
+    <rect x="292" y="381" width="336.2" height="8" rx="4" class="repo-bar" style="--bar-delay:0.21s" fill="url(#bar)" opacity="0.81" />
+    <text x="842" y="391" text-anchor="end" class="count">12,687</text>
+  </g>
+  <path d="M55 406H844" stroke="#303d40" />
+  <g>
+    <text x="55" y="435" class="row" clip-path="url(#chart-label-space)">Fren Rider</text>
+    <rect x="292" y="425" width="382" height="8" rx="4" fill="#2a383c" />
+    <rect x="292" y="425" width="327.3" height="8" rx="4" class="repo-bar" style="--bar-delay:0.30s" fill="url(#bar)" opacity="0.81" />
+    <text x="842" y="435" text-anchor="end" class="count">12,349</text>
+  </g>
+  <path d="M55 450H844" stroke="#303d40" />
+  <g>
+    <text x="55" y="479" class="row" clip-path="url(#chart-label-space)">VERMAXION</text>
+    <rect x="292" y="469" width="382" height="8" rx="4" fill="#2a383c" />
+    <rect x="292" y="469" width="307.2" height="8" rx="4" class="repo-bar" style="--bar-delay:0.39s" fill="url(#bar)" opacity="0.81" />
+    <text x="842" y="479" text-anchor="end" class="count">11,594</text>
+  </g>
+  <path d="M55 494H844" stroke="#303d40" />
+  <g>
+    <text x="55" y="523" class="row" clip-path="url(#chart-label-space)">MOGTOME</text>
+    <rect x="292" y="513" width="382" height="8" rx="4" fill="#2a383c" />
+    <rect x="292" y="513" width="288.3" height="8" rx="4" class="repo-bar" style="--bar-delay:0.48s" fill="url(#bar)" opacity="0.81" />
+    <text x="842" y="523" text-anchor="end" class="count">10,881</text>
+  </g>
+  <!-- chart-rows:end -->
+</svg>

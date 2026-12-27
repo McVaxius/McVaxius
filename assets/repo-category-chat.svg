@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="88" viewBox="33 726 410 88" role="img" aria-labelledby="title desc">
+  <title id="title">Chat, roleplay, and appearance</title>
+  <desc id="desc">4 projects including Hello Fellow Human, DhogGPT and Krangler.</desc>
+  <defs>
+    <linearGradient id="card" x2="1" y2="1">
+      <stop stop-color="#222e31" />
+      <stop offset="1" stop-color="#1a2427" />
+    </linearGradient>
+    <symbol id="arrow" viewBox="0 0 16 16">
+      <path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="chat" viewBox="0 0 24 24">
+      <path d="M20 13a4 4 0 0 1-4 4H9l-4 3v-4a4 4 0 0 1-1-3V8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v5ZM8 10h8m-8 3h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+  </defs>
+  <style>
+  text { font-family: 'Segoe UI', Arial, sans-serif; fill: #eeeae2; }
+  .small { font-size: 13px; fill: #b6c2bf; }
+  .group { font-size: 17px; font-weight: 650; }
+</style>
+  <rect x="34" y="727" width="408" height="86" rx="12" fill="url(#card)" class="outline" stroke="#3d4c4d" />
+  <rect x="49" y="743" width="36" height="36" rx="8" fill="#302838" />
+  <use href="#chat" x="56" y="750" width="22" height="22" color="#cdb7df" />
+  <text x="97" y="755" class="group">Chat, roleplay, and appearance</text>
+  <text x="97" y="776" class="small">Hello Fellow Human, DhogGPT, Krangler</text>
+  <text x="97" y="796" class="small">4 projects</text>
+  <use href="#arrow" x="408" y="745" width="15" height="15" color="#cdb7df" />
+</svg>

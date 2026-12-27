@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="88" viewBox="457 626 410 88" role="img" aria-labelledby="title desc">
+  <title id="title">Daily tasks, chocobos, and HUD</title>
+  <desc id="desc">5 projects including VERMAXION, Chocobo Colourized and TTSL.</desc>
+  <defs>
+    <linearGradient id="card" x2="1" y2="1">
+      <stop stop-color="#222e31" />
+      <stop offset="1" stop-color="#1a2427" />
+    </linearGradient>
+    <symbol id="arrow" viewBox="0 0 16 16">
+      <path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="daily" viewBox="0 0 24 24">
+      <rect x="4" y="6" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" />
+      <path d="M8 4v4m8-4v4M4 11h16m-11 5 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+  </defs>
+  <style>
+  text { font-family: 'Segoe UI', Arial, sans-serif; fill: #eeeae2; }
+  .small { font-size: 13px; fill: #b6c2bf; }
+  .group { font-size: 17px; font-weight: 650; }
+</style>
+  <rect x="458" y="627" width="408" height="86" rx="12" fill="url(#card)" class="outline" stroke="#3d4c4d" />
+  <rect x="473" y="643" width="36" height="36" rx="8" fill="#20312d" />
+  <use href="#daily" x="480" y="650" width="22" height="22" color="#add0bd" />
+  <text x="521" y="655" class="group">Daily tasks, chocobos, and HUD</text>
+  <text x="521" y="676" class="small">VERMAXION, Chocobo Colourized, TTSL</text>
+  <text x="521" y="696" class="small">5 projects</text>
+  <use href="#arrow" x="832" y="645" width="15" height="15" color="#add0bd" />
+</svg>
