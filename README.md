@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="McVaxius - The Dumpster Fire. Dalamud plugins for Final Fantasy XIV.">
 
-[Featured projects](#projects) · [All repositories](https://github.com/McVaxius?tab=repositories)
+[Install plugins](https://github.com/McVaxius/TheDumpsterFire#installation) · [Most downloaded](#most-downloaded) · [Featured projects](#projects) · [Browse repositories](#browse-repositories)
 
 <!-- downloads:start -->
 
@@ -44,3 +44,40 @@ Release asset totals include files such as manifests and icons. Rankings use pac
 </tr>
 </tbody>
 </table>
+
+## Browse repositories
+
+[All repositories](https://github.com/McVaxius?tab=repositories) · [Source repositories](https://github.com/McVaxius?tab=repositories&type=source) · [Forks](https://github.com/McVaxius?tab=repositories&type=fork)
+
+### Duty and party play
+
+- [AI Duty Solver](https://github.com/McVaxius/ADS) — Duty objectives and encounter routing.
+- [BMR Variant Loader](https://github.com/McVaxius/BMRVariantLoader-Public) — Public packages and the Dalamud feed.
+- [Coppelia](https://github.com/McVaxius/Coppelia) — Watched-target healing and party support.
+- [DAD](https://github.com/McVaxius/dad) — Run planning and queue coordination.
+- [Fren Rider](https://github.com/McVaxius/FrenRider) — Party following and mount coordination.
+- [Loot Goblin](https://github.com/McVaxius/LootGoblin) — Treasure map queues and party navigation.
+- [MOGTOME](https://github.com/McVaxius/MOGTOME) — Duty runs and tomestone farming.
+
+### Daily tasks, chocobos, and HUD
+
+- [Chocobo Colourized](https://github.com/McVaxius/ChocoboColourized) — Colour calculator and fruit feeding order.
+- [ChokeAbo](https://github.com/McVaxius/ChokeAbo) — Chocobo stable feeding and vendor planning.
+- [DPS](https://github.com/McVaxius/DPS) — Hides non-party clutter on lower-spec clients.
+- [TTSL](https://github.com/McVaxius/TTSL) — Compact combat and party HUD.
+- [VERMAXION](https://github.com/McVaxius/VERMAXION) — Daily and weekly tasks with per-character settings.
+
+### Chat, roleplay, and appearance
+
+- [DhogGPT](https://github.com/McVaxius/DhogGPT) — In-game chat translation.
+- [Hello Fellow Human](https://github.com/McVaxius/HelloFellowHuman) — Roleplay responses to players and emotes.
+- [JabberDhog](https://github.com/McVaxius/jdhog) — Offline-first roleplay chatbot project.
+- [Krangler](https://github.com/McVaxius/Krangler) — Screenshot privacy and local appearance controls.
+
+### Plugin feeds and developer tools
+
+- [The Dumpster Fire](https://github.com/McVaxius/TheDumpsterFire) — The main Dalamud plugin feed and installation guide.
+- [Botology](https://github.com/McVaxius/botology) — Plugin discovery, installation, and repository management.
+- [AethertekUI](https://github.com/McVaxius/aethertekUI) — C# UI library for Dalamud and desktop tools.
+- [XA DevHub](https://github.com/McVaxius/devhub) — Windows project, ticket, and build management.
+- [Dhog's Breakfeast](https://github.com/McVaxius/dhogsbreakfeast) — Lua helpers and archived Something Need Doing scripts.
