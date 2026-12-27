@@ -6,20 +6,20 @@
 
 ## Most downloaded
 
-**110,418 release asset downloads** · **99,856 package downloads** · 44 public repos
+**110,642 release asset downloads** · **100,072 package downloads** · 44 public repos
 
 | Repository | Package downloads | Releases |
 | :--- | ---: | :--- |
-| [ADS](https://github.com/McVaxius/ADS) | 14,386 | [View releases](https://github.com/McVaxius/ADS/releases) |
-| [LootGoblin](https://github.com/McVaxius/LootGoblin) | 12,659 | [View releases](https://github.com/McVaxius/LootGoblin/releases) |
-| [FrenRider](https://github.com/McVaxius/FrenRider) | 12,327 | [View releases](https://github.com/McVaxius/FrenRider/releases) |
-| [VERMAXION](https://github.com/McVaxius/VERMAXION) | 11,572 | [View releases](https://github.com/McVaxius/VERMAXION/releases) |
-| [MOGTOME](https://github.com/McVaxius/MOGTOME) | 10,864 | [View releases](https://github.com/McVaxius/MOGTOME/releases) |
-| [BMRVariantLoader-Public](https://github.com/McVaxius/BMRVariantLoader-Public) | 8,367 | [View releases](https://github.com/McVaxius/BMRVariantLoader-Public/releases) |
-| [HelloFellowHuman](https://github.com/McVaxius/HelloFellowHuman) | 3,876 | [View releases](https://github.com/McVaxius/HelloFellowHuman/releases) |
-| [botology](https://github.com/McVaxius/botology) | 3,592 | [View releases](https://github.com/McVaxius/botology/releases) |
-| [DPS](https://github.com/McVaxius/DPS) | 3,188 | [View releases](https://github.com/McVaxius/DPS/releases) |
-| [ChocoboColourized](https://github.com/McVaxius/ChocoboColourized) | 2,954 | [View releases](https://github.com/McVaxius/ChocoboColourized/releases) |
+| [ADS](https://github.com/McVaxius/ADS) | 14,408 | [View releases](https://github.com/McVaxius/ADS/releases) |
+| [LootGoblin](https://github.com/McVaxius/LootGoblin) | 12,680 | [View releases](https://github.com/McVaxius/LootGoblin/releases) |
+| [FrenRider](https://github.com/McVaxius/FrenRider) | 12,342 | [View releases](https://github.com/McVaxius/FrenRider/releases) |
+| [VERMAXION](https://github.com/McVaxius/VERMAXION) | 11,588 | [View releases](https://github.com/McVaxius/VERMAXION/releases) |
+| [MOGTOME](https://github.com/McVaxius/MOGTOME) | 10,877 | [View releases](https://github.com/McVaxius/MOGTOME/releases) |
+| [BMRVariantLoader-Public](https://github.com/McVaxius/BMRVariantLoader-Public) | 8,420 | [View releases](https://github.com/McVaxius/BMRVariantLoader-Public/releases) |
+| [HelloFellowHuman](https://github.com/McVaxius/HelloFellowHuman) | 3,881 | [View releases](https://github.com/McVaxius/HelloFellowHuman/releases) |
+| [botology](https://github.com/McVaxius/botology) | 3,604 | [View releases](https://github.com/McVaxius/botology/releases) |
+| [DPS](https://github.com/McVaxius/DPS) | 3,190 | [View releases](https://github.com/McVaxius/DPS/releases) |
+| [ChocoboColourized](https://github.com/McVaxius/ChocoboColourized) | 2,962 | [View releases](https://github.com/McVaxius/ChocoboColourized/releases) |
 
 Release asset totals include files such as manifests and icons. Rankings use package downloads, excluding source archives. Counts include prereleases, repeat downloads, and automatic updates.
 
@@ -31,16 +31,16 @@ Release asset totals include files such as manifests and icons. Rankings use pac
 <thead><tr><th width="50%">Duty and combat</th><th width="50%">Tools and utilities</th></tr></thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/McVaxius/LootGoblin"><img src="assets/loot-goblin.svg" width="100%" alt="Loot Goblin - Treasure map queues and party navigation"></a><br><sub><!-- release-stats:LootGoblin -->12,659 package downloads · <a href="https://github.com/McVaxius/LootGoblin/releases/tag/v1.1.1.30">v1.1.1.30</a><!-- /release-stats --></sub></td>
-<td><a href="https://github.com/McVaxius/ChocoboColourized"><img src="assets/chocobo-colourized.svg" width="100%" alt="Chocobo Colourized - Colour calculator and fruit feeding order"></a><br><sub><!-- release-stats:ChocoboColourized -->2,954 package downloads · <a href="https://github.com/McVaxius/ChocoboColourized/releases/tag/v2.0.0.20">v2.0.0.20</a><!-- /release-stats --></sub></td>
+<td><a href="https://github.com/McVaxius/LootGoblin"><img src="assets/loot-goblin.svg" width="100%" alt="Loot Goblin - Treasure map queues and party navigation"></a><br><sub><!-- release-stats:LootGoblin -->12,680 package downloads · <a href="https://github.com/McVaxius/LootGoblin/releases/tag/v1.1.1.30">v1.1.1.30</a><!-- /release-stats --></sub></td>
+<td><a href="https://github.com/McVaxius/ChocoboColourized"><img src="assets/chocobo-colourized.svg" width="100%" alt="Chocobo Colourized - Colour calculator and fruit feeding order"></a><br><sub><!-- release-stats:ChocoboColourized -->2,962 package downloads · <a href="https://github.com/McVaxius/ChocoboColourized/releases/tag/v2.0.0.20">v2.0.0.20</a><!-- /release-stats --></sub></td>
 </tr>
 <tr>
-<td><a href="https://github.com/McVaxius/ADS"><img src="assets/ai-duty-solver.svg" width="100%" alt="AI Duty Solver - Duty objectives and encounter routing"></a><br><sub><!-- release-stats:ADS -->14,386 package downloads · <a href="https://github.com/McVaxius/ADS/releases/tag/v2.4.0.0">v2.4.0.0</a><!-- /release-stats --></sub></td>
-<td><a href="https://github.com/McVaxius/HelloFellowHuman"><img src="assets/hello-fellow-human.svg" width="100%" alt="Hello Fellow Human - Roleplay responses to players and emotes"></a><br><sub><!-- release-stats:HelloFellowHuman -->3,876 package downloads · <a href="https://github.com/McVaxius/HelloFellowHuman/releases/tag/v2.0.0.26">v2.0.0.26</a><!-- /release-stats --></sub></td>
+<td><a href="https://github.com/McVaxius/ADS"><img src="assets/ai-duty-solver.svg" width="100%" alt="AI Duty Solver - Duty objectives and encounter routing"></a><br><sub><!-- release-stats:ADS -->14,408 package downloads · <a href="https://github.com/McVaxius/ADS/releases/tag/v2.4.0.0">v2.4.0.0</a><!-- /release-stats --></sub></td>
+<td><a href="https://github.com/McVaxius/HelloFellowHuman"><img src="assets/hello-fellow-human.svg" width="100%" alt="Hello Fellow Human - Roleplay responses to players and emotes"></a><br><sub><!-- release-stats:HelloFellowHuman -->3,881 package downloads · <a href="https://github.com/McVaxius/HelloFellowHuman/releases/tag/v2.0.0.26">v2.0.0.26</a><!-- /release-stats --></sub></td>
 </tr>
 <tr>
-<td><a href="https://github.com/McVaxius/TTSL"><img src="assets/ttsl.svg" width="100%" alt="TTSL - Combat HUD and party radar"></a><br><sub><!-- release-stats:TTSL -->1,617 package downloads · <a href="https://github.com/McVaxius/TTSL/releases/tag/v1.0.0.22">v1.0.0.22</a><!-- /release-stats --></sub></td>
-<td><a href="https://github.com/McVaxius/BMRVariantLoader-Public"><img src="assets/bmr-variant-loader.svg" width="100%" alt="BMR Variant Loader - Public plugin packages and Dalamud feed"></a><br><sub><!-- release-stats:BMRVariantLoader-Public -->8,367 package downloads · <a href="https://github.com/McVaxius/BMRVariantLoader-Public/releases">Releases</a><!-- /release-stats --></sub></td>
+<td><a href="https://github.com/McVaxius/TTSL"><img src="assets/ttsl.svg" width="100%" alt="TTSL - Combat HUD and party radar"></a><br><sub><!-- release-stats:TTSL -->1,619 package downloads · <a href="https://github.com/McVaxius/TTSL/releases/tag/v1.0.0.22">v1.0.0.22</a><!-- /release-stats --></sub></td>
+<td><a href="https://github.com/McVaxius/BMRVariantLoader-Public"><img src="assets/bmr-variant-loader.svg" width="100%" alt="BMR Variant Loader - Public plugin packages and Dalamud feed"></a><br><sub><!-- release-stats:BMRVariantLoader-Public -->8,420 package downloads · <a href="https://github.com/McVaxius/BMRVariantLoader-Public/releases">Releases</a><!-- /release-stats --></sub></td>
 </tr>
 </tbody>
 </table>
