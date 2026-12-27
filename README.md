@@ -158,3 +158,5 @@
   <source media="(max-width: 767px)" srcset="assets/directory-v1/ocarina-of-tesseract-mobile.svg">
   <img src="assets/directory-v1/ocarina-of-tesseract.svg" width="100%" alt="Ocarina of Tesseract. A total conversion of Nintendo 64 Ocarina of Time v1.2 into an action RPG. Play as Link or Linkle with up to two active allies and unlock Navi as a fourth fighter. Build each fighter's stats through level 100, set their tactics, and discover 400 affixes across gear and named enemies. Seeded New Game+ uses Ship of Harkinian's randomizer to shuffle dungeon finds and other progression items.">
 </picture>
+
+<p><a href="https://github.com/McVaxius/OOT">View Ocarina of Tesseract on GitHub</a></p>
