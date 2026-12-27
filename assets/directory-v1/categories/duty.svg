@@ -15,7 +15,7 @@
     </mask>
   </defs>
   <style>    text {font-family:"Segoe UI",Arial,sans-serif;fill:#eae9e2}
-    .section-title {font-family:Georgia,serif;font-size:26px;font-weight:bold;letter-spacing:-.34px}
+
     .caption {font-size:15px;fill:#bac5c0}
     .note {font-size:13px;fill:#b5bfbd}
       .scene-motion { display:none; }
@@ -60,9 +60,8 @@
       <rect x="460" y="0" width="380" height="112" fill="#855940" opacity=".14" />
       <path class="scene-motion map-trace" d="M592 103l18-5 21 3 17-7 23 2 15-5" pathLength="1" fill="none" stroke="#ffb97c" stroke-width="1.3" stroke-dashoffset="1" stroke-linecap="round" opacity="0" />
     </g>
-    <text x="23" y="44" class="section-title">Duty and party play</text>
-    <text x="24" y="69" class="caption">Encounter tools, group runs, and party support.</text>
-    <text x="24" y="92" class="note" style="fill:#e3b795">9 repositories</text>
+    <text x="24" y="49" class="caption">Encounter tools, group runs, and party support.</text>
+    <text x="24" y="75" class="note" style="fill:#e3b795">9 repositories</text>
   </g>
   <rect x="1" y="1" width="838" height="110" rx="13" fill="none" stroke="#e3b795" stroke-opacity=".35" />
 </svg>

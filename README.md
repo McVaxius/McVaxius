@@ -13,16 +13,14 @@
 
 ## Browse by category
 
-[Duty and party play](#directory-duty) · [Daily activities and HUD](#directory-daily) · [Chat, audio, and appearance](#directory-chat) · [Feeds and developer tools](#directory-studio) · [Public hosts and side projects](#directory-hosts) · [Forks](#directory-forks)
+[Duty and party play](#duty-and-party-play) · [Daily activities and HUD](#daily-activities-and-hud) · [Chat, audio, and appearance](#chat-audio-and-appearance) · [Feeds and developer tools](#plugin-feeds-and-developer-tools) · [Public hosts and side projects](#public-hosts-and-side-projects) · [Forks](#forks)
 
-<a name="directory-duty"></a>
+### Duty and party play
 
-<h3>
-  <picture>
+<picture>
     <source media="(max-width: 767px)" srcset="assets/directory-v1/categories/duty-mobile.svg">
     <img src="assets/directory-v1/categories/duty.svg" width="100%" alt="Duty and party play. Encounter tools, group runs, and party support.">
   </picture>
-</h3>
 
 <p align="center">
   <a href="https://github.com/McVaxius/ADS"><img src="assets/directory-v1/cards/ads.svg" width="390" alt="AI Duty Solver. Duty objectives and encounter routing."></a>
@@ -48,14 +46,12 @@
   <a href="https://github.com/McVaxius/MOGTOME"><img src="assets/directory-v1/cards/mogtome.svg" width="390" alt="MOGTOME. Duty runs and tomestone farming."></a>
 </p>
 
-<a name="directory-daily"></a>
+### Daily activities and HUD
 
-<h3>
-  <picture>
+<picture>
     <source media="(max-width: 767px)" srcset="assets/directory-v1/categories/daily-mobile.svg">
     <img src="assets/directory-v1/categories/daily.svg" width="100%" alt="Daily activities and HUD. Chocobo care, recurring tasks, and interface tools.">
   </picture>
-</h3>
 
 <p align="center">
   <a href="https://github.com/McVaxius/BLUNDERVILE"><img src="assets/directory-v1/cards/blundervile.svg" width="390" alt="BLUNDERVILE. Dalamud minigame project."></a>
@@ -76,14 +72,12 @@
   <a href="https://github.com/McVaxius/VERMAXION"><img src="assets/directory-v1/cards/vermaxion.svg" width="390" alt="VERMAXION. Daily and weekly tasks per character."></a>
 </p>
 
-<a name="directory-chat"></a>
+### Chat, audio, and appearance
 
-<h3>
-  <picture>
+<picture>
     <source media="(max-width: 767px)" srcset="assets/directory-v1/categories/chat-mobile.svg">
     <img src="assets/directory-v1/categories/chat.svg" width="100%" alt="Chat, audio, and appearance. Translation, roleplay, sound, and screenshot tools.">
   </picture>
-</h3>
 
 <p align="center">
   <a href="https://github.com/McVaxius/DhogGPT"><img src="assets/directory-v1/cards/dhoggpt.svg" width="390" alt="DhogGPT. In-game chat translation."></a>
@@ -99,14 +93,12 @@
   <a href="https://github.com/McVaxius/Krangler"><img src="assets/directory-v1/cards/krangler.svg" width="390" alt="Krangler. Screenshot privacy and local appearance."></a>
 </p>
 
-<a name="directory-studio"></a>
+### Plugin feeds and developer tools
 
-<h3>
-  <picture>
+<picture>
     <source media="(max-width: 767px)" srcset="assets/directory-v1/categories/studio-mobile.svg">
     <img src="assets/directory-v1/categories/studio.svg" width="100%" alt="Plugin feeds and developer tools. Installation, catalogs, libraries, and project tools.">
   </picture>
-</h3>
 
 <p align="center">
   <a href="https://github.com/McVaxius/aethertekUI"><img src="assets/directory-v1/cards/aethertekui.svg" width="390" alt="AethertekUI. C# UI library for Dalamud and desktop tools."></a>
@@ -128,14 +120,12 @@
   <a href="https://github.com/McVaxius/TheDumpsterFire"><img src="assets/directory-v1/cards/thedumpsterfire.svg" width="390" alt="The Dumpster Fire. Main Dalamud plugin feed and setup guide."></a>
 </p>
 
-<a name="directory-hosts"></a>
+### Public hosts and side projects
 
-<h3>
-  <picture>
+<picture>
     <source media="(max-width: 767px)" srcset="assets/directory-v1/categories/hosts-mobile.svg">
     <img src="assets/directory-v1/categories/hosts.svg" width="100%" alt="Public hosts and side projects. Public plugin packages, module hosts, and game mods.">
   </picture>
-</h3>
 
 <p align="center">
   <a href="https://github.com/McVaxius/BMRVariantLoader-Public"><img src="assets/directory-v1/cards/bmrvariantloader-public.svg" width="390" alt="BMR Variant Loader. Public plugin packages and the Dalamud feed."></a>
@@ -151,14 +141,12 @@
   <a href="https://github.com/McVaxius/mhw-rng-hunter"><img src="assets/directory-v1/cards/mhw-rng-hunter.svg" width="390" alt="MHW RNG Hunter. NPC swapper for Monster Hunter: World."></a>
 </p>
 
-<a name="directory-forks"></a>
+### Forks
 
-<h3>
-  <picture>
+<picture>
     <source media="(max-width: 767px)" srcset="assets/directory-v1/categories/forks-mobile.svg">
     <img src="assets/directory-v1/categories/forks.svg" width="100%" alt="Forks. Upstream projects with a fork under this account.">
   </picture>
-</h3>
 
 <p align="center">
   <a href="https://github.com/McVaxius/Automaton"><img src="assets/directory-v1/cards/automaton.svg" width="390" alt="Automaton. Fork of Jaksuhn/ffxiv-bundleoftweaks."></a>

@@ -15,7 +15,7 @@
     </mask>
   </defs>
   <style>    text {font-family:"Segoe UI",Arial,sans-serif;fill:#eae9e2}
-    .section-title {font-family:Georgia,serif;font-size:26px;font-weight:bold;letter-spacing:-.34px}
+
     .caption {font-size:15px;fill:#bac5c0}
     .note {font-size:13px;fill:#b5bfbd}
       .scene-motion { display:none; }
@@ -60,9 +60,8 @@
       <rect x="460" y="0" width="380" height="112" fill="#b48650" opacity=".14" />
       <path class="scene-motion latch-light" d="M784 89l5 0 0 6h-5Z" fill="none" stroke="#ffda9c" opacity="0" stroke-width="1.5" />
     </g>
-    <text x="23" y="44" class="section-title">Public hosts and side projects</text>
-    <text x="24" y="69" class="caption">Public plugin packages, module hosts, and game mods.</text>
-    <text x="24" y="92" class="note" style="fill:#dfc59c">5 repositories</text>
+    <text x="24" y="49" class="caption">Public plugin packages, module hosts, and game mods.</text>
+    <text x="24" y="75" class="note" style="fill:#dfc59c">5 repositories</text>
   </g>
   <rect x="1" y="1" width="838" height="110" rx="13" fill="none" stroke="#dfc59c" stroke-opacity=".35" />
 </svg>

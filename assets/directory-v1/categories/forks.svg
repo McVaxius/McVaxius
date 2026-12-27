@@ -15,7 +15,7 @@
     </mask>
   </defs>
   <style>    text {font-family:"Segoe UI",Arial,sans-serif;fill:#eae9e2}
-    .section-title {font-family:Georgia,serif;font-size:26px;font-weight:bold;letter-spacing:-.34px}
+
     .caption {font-size:15px;fill:#bac5c0}
     .note {font-size:13px;fill:#b5bfbd}
       .scene-motion { display:none; }
@@ -60,9 +60,8 @@
       <rect x="460" y="0" width="380" height="112" fill="#535882" opacity=".14" />
       <path class="scene-motion fork-route" d="M583 30l29 16 22-7 21 12 29-1 15-16" pathLength="1" fill="none" stroke="#aad7ff" stroke-width="1.7" stroke-dashoffset="1" stroke-linecap="round" opacity="0" />
     </g>
-    <text x="23" y="44" class="section-title">Forks</text>
-    <text x="24" y="69" class="caption">Upstream projects with a fork under this account.</text>
-    <text x="24" y="92" class="note" style="fill:#b5bacc">10 repositories</text>
+    <text x="24" y="49" class="caption">Upstream projects with a fork under this account.</text>
+    <text x="24" y="75" class="note" style="fill:#b5bacc">10 repositories</text>
   </g>
   <rect x="1" y="1" width="838" height="110" rx="13" fill="none" stroke="#b5bacc" stroke-opacity=".35" />
 </svg>

@@ -15,7 +15,7 @@
     </mask>
   </defs>
   <style>    text {font-family:"Segoe UI",Arial,sans-serif;fill:#eae9e2}
-    .section-title {font-family:Georgia,serif;font-size:26px;font-weight:bold;letter-spacing:-.34px}
+
     .caption {font-size:15px;fill:#bac5c0}
     .note {font-size:13px;fill:#b5bfbd}
       .scene-motion { display:none; }
@@ -62,9 +62,8 @@
         <path class="stable-hand" d="M0 1v-5.2" stroke="#fae4aa" stroke-width="1.12" stroke-linecap="round" />
       </g>
     </g>
-    <text x="23" y="44" class="section-title">Daily activities and HUD</text>
-    <text x="24" y="69" class="caption">Chocobo care, recurring tasks, and interface tools.</text>
-    <text x="24" y="92" class="note" style="fill:#afd2b5">7 repositories</text>
+    <text x="24" y="49" class="caption">Chocobo care, recurring tasks, and interface tools.</text>
+    <text x="24" y="75" class="note" style="fill:#afd2b5">7 repositories</text>
   </g>
   <rect x="1" y="1" width="838" height="110" rx="13" fill="none" stroke="#afd2b5" stroke-opacity=".35" />
 </svg>

@@ -15,7 +15,7 @@
     </mask>
   </defs>
   <style>    text {font-family:"Segoe UI",Arial,sans-serif;fill:#eae9e2}
-    .section-title {font-family:Georgia,serif;font-size:26px;font-weight:bold;letter-spacing:-.34px}
+
     .caption {font-size:15px;fill:#bac5c0}
     .note {font-size:13px;fill:#b5bfbd}
       .scene-motion { display:none; }
@@ -52,8 +52,7 @@
         48%, 58% { opacity:.68; }
         72% { opacity:0; }
       }
-
-.section-title {font-size:23px}.note {font-size:14px}</style>
+.note {font-size:14px}</style>
   <g clip-path="url(#panel-boundary)">
     <rect width="450" height="130" fill="#382f24" />
     <g mask="url(#scene-edge)">
@@ -63,9 +62,7 @@
         <path class="scene-motion latch-light" d="M784 89l5 0 0 6h-5Z" fill="none" stroke="#ffda9c" opacity="0" stroke-width="1.5" />
       </g>
     </g>
-    <text x="14" y="38" class="section-title">Public hosts and</text>
-    <text x="14" y="62" class="section-title">side projects</text>
-    <text x="15" y="110" class="note" style="fill:#dfc59c">5 repositories</text>
+    <text x="15" y="70" class="note" style="fill:#dfc59c">5 repositories</text>
   </g>
   <rect x="1" y="1" width="448" height="128" rx="13" fill="none" stroke="#dfc59c" stroke-opacity=".35" />
 </svg>

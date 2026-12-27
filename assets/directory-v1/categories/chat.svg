@@ -15,7 +15,7 @@
     </mask>
   </defs>
   <style>    text {font-family:"Segoe UI",Arial,sans-serif;fill:#eae9e2}
-    .section-title {font-family:Georgia,serif;font-size:26px;font-weight:bold;letter-spacing:-.34px}
+
     .caption {font-size:15px;fill:#bac5c0}
     .note {font-size:13px;fill:#b5bfbd}
       .scene-motion { display:none; }
@@ -64,9 +64,8 @@
         <circle class="mix-led" cx="745" cy="101" r="1.8" opacity="0" />
       </g>
     </g>
-    <text x="23" y="44" class="section-title">Chat, audio, and appearance</text>
-    <text x="24" y="69" class="caption">Translation, roleplay, sound, and screenshot tools.</text>
-    <text x="24" y="92" class="note" style="fill:#d0b5dd">5 repositories</text>
+    <text x="24" y="49" class="caption">Translation, roleplay, sound, and screenshot tools.</text>
+    <text x="24" y="75" class="note" style="fill:#d0b5dd">5 repositories</text>
   </g>
   <rect x="1" y="1" width="838" height="110" rx="13" fill="none" stroke="#d0b5dd" stroke-opacity=".35" />
 </svg>
