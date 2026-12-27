@@ -48,10 +48,10 @@
 </style>
   <rect x="1" y="106" width="898" height="484" rx="20" fill="url(#backdrop)" stroke="#44504e" />
   <rect x="34" y="124" width="290" height="106" rx="12" fill="#252420" stroke="#705444" />
-  <text x="53" y="178" class="large-metric" id="chart-packages">100,120</text>
+  <text x="53" y="178" class="large-metric" id="chart-packages">100,118</text>
   <text x="54" y="205" class="caption">Package downloads</text>
   <rect x="339" y="124" width="266" height="106" rx="12" fill="url(#card)" stroke="#3a4848" />
-  <text x="358" y="178" class="metric" id="chart-assets">110,692</text>
+  <text x="358" y="178" class="metric" id="chart-assets">110,688</text>
   <text x="359" y="205" class="caption">Release asset downloads</text>
   <rect x="620" y="124" width="246" height="106" rx="12" fill="url(#card)" stroke="#3a4848" />
   <text x="639" y="178" class="metric" id="chart-repositories">44</text>

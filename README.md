@@ -24,7 +24,7 @@
 
 ## Most downloaded
 
-**110,692 release asset downloads** · **100,120 package downloads** · 44 public repos
+**110,688 release asset downloads** · **100,118 package downloads** · 44 public repos
 
 | Repository | Package downloads | Releases |
 | :--- | ---: | :--- |
@@ -33,7 +33,7 @@
 | [FrenRider](https://github.com/McVaxius/FrenRider) | 12,349 | [View releases](https://github.com/McVaxius/FrenRider/releases) |
 | [VERMAXION](https://github.com/McVaxius/VERMAXION) | 11,594 | [View releases](https://github.com/McVaxius/VERMAXION/releases) |
 | [MOGTOME](https://github.com/McVaxius/MOGTOME) | 10,881 | [View releases](https://github.com/McVaxius/MOGTOME/releases) |
-| [BMRVariantLoader-Public](https://github.com/McVaxius/BMRVariantLoader-Public) | 8,430 | [View releases](https://github.com/McVaxius/BMRVariantLoader-Public/releases) |
+| [BMRVariantLoader-Public](https://github.com/McVaxius/BMRVariantLoader-Public) | 8,428 | [View releases](https://github.com/McVaxius/BMRVariantLoader-Public/releases) |
 | [HelloFellowHuman](https://github.com/McVaxius/HelloFellowHuman) | 3,881 | [View releases](https://github.com/McVaxius/HelloFellowHuman/releases) |
 | [botology](https://github.com/McVaxius/botology) | 3,605 | [View releases](https://github.com/McVaxius/botology/releases) |
 | [DPS](https://github.com/McVaxius/DPS) | 3,190 | [View releases](https://github.com/McVaxius/DPS/releases) |
@@ -58,7 +58,7 @@ Release asset totals include files such as manifests and icons. Rankings use pac
 </tr>
 <tr>
 <td><a href="https://github.com/McVaxius/TTSL"><img src="assets/ttsl.svg" width="100%" alt="TTSL - Combat HUD and party radar"></a><br><sub><!-- release-stats:TTSL -->1,619 package downloads · <a href="https://github.com/McVaxius/TTSL/releases/tag/v1.0.0.22">v1.0.0.22</a><!-- /release-stats --></sub></td>
-<td><a href="https://github.com/McVaxius/BMRVariantLoader-Public"><img src="assets/bmr-variant-loader.svg" width="100%" alt="BMR Variant Loader - Public plugin packages and Dalamud feed"></a><br><sub><!-- release-stats:BMRVariantLoader-Public -->8,430 package downloads · <a href="https://github.com/McVaxius/BMRVariantLoader-Public/releases">Releases</a><!-- /release-stats --></sub></td>
+<td><a href="https://github.com/McVaxius/BMRVariantLoader-Public"><img src="assets/bmr-variant-loader.svg" width="100%" alt="BMR Variant Loader - Public plugin packages and Dalamud feed"></a><br><sub><!-- release-stats:BMRVariantLoader-Public -->8,428 package downloads · <a href="https://github.com/McVaxius/BMRVariantLoader-Public/releases">Releases</a><!-- /release-stats --></sub></td>
 </tr>
 </tbody>
 </table>
