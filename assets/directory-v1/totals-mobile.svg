@@ -13,10 +13,10 @@
     .highlight {fill:#f0c69e}
 .total {font-size:25px}.note {font-size:12px}</style>
   <rect x="3" y="4" width="144" height="78" rx="11" fill="#2b2723" stroke="#6a5040" />
-  <text x="15" y="38" class="total highlight" id="total-packages">101,656</text>
+  <text x="15" y="38" class="total highlight" id="total-packages">102,134</text>
   <text x="15" y="55" class="note">Package downloads</text>
   <rect x="153" y="4" width="144" height="78" rx="11" fill="url(#project-card)" stroke="#42504f" />
-  <text x="165" y="38" class="total" id="total-assets">112,249</text>
+  <text x="165" y="38" class="total" id="total-assets">112,744</text>
   <text x="165" y="55" class="note">Release asset</text>
   <text x="165" y="69" class="note">downloads</text>
   <rect x="303" y="4" width="144" height="78" rx="11" fill="url(#project-card)" stroke="#42504f" />
