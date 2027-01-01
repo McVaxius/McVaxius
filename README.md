@@ -8,7 +8,7 @@
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/directory-v1/totals-mobile.svg">
-  <img src="assets/directory-v1/totals.svg" width="100%" alt="104,263 package downloads. 115,409 release asset downloads. 46 public repositories.">
+  <img src="assets/directory-v1/totals.svg" width="100%" alt="104,813 package downloads. 116,448 release asset downloads. 46 public repositories.">
 </picture>
 
 ## Browse by category
